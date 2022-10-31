@@ -29,7 +29,8 @@
 <img width="1440" alt="스크린샷 2022-10-31 오전 10 40 19" src="https://user-images.githubusercontent.com/112948580/198921894-bd233414-ccbe-4baf-90d5-36ab2df18569.png">
 <br/><br/>
 <img width="1440" alt="스크린샷 2022-10-31 오전 10 49 24" src="https://user-images.githubusercontent.com/112948580/198922030-8804f005-7bc9-422f-ab1f-6aa6c28afba0.png">
+<br/><br/><br/>
 Result
 <br/><br/>
-![70BC6CC0-AE99-4FA4-9A46-8008F4C09505](https://user-images.githubusercontent.com/112948580/198922054-a26a7048-a905-4386-8bd1-5cc76821f8b5.jpg)
+<img width="465" alt="스크린샷 2022-10-31 오후 12 06 31" src="https://user-images.githubusercontent.com/112948580/198922789-a22ac681-dd80-403c-ad22-1ed45ae61bd4.png">
 
